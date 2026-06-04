@@ -1,0 +1,12 @@
+﻿.env
+__pycache__/
+*.pyc
+build/
+dist/
+build_win/
+dist_win/
+build_linux/
+dist_linux/
+build_windows/
+dist_windows/
+notifier_debug.txt
